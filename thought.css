@@ -7,6 +7,8 @@
 :root {
   --thought-ink: var(--heading-color);
   --thought-ink-soft: var(--text-muted);
+  /* The saying itself: a soft slate, quieter than the near-black headings */
+  --thought-quote-ink: #556377;
   --thought-ember: var(--link-color);
   --thought-ember-soft: rgba(37, 99, 235, 0.08);
   --thought-edge: color-mix(in srgb, var(--border-color) 60%, transparent);
@@ -15,6 +17,7 @@
 body.dark-mode {
   --thought-ink: #ffffff;
   --thought-ink-soft: #94a3b8;
+  --thought-quote-ink: #b4c0cf;
   --thought-ember: #93c5fd;
   --thought-ember-soft: rgba(147, 197, 253, 0.1);
   --thought-edge: rgba(255, 255, 255, 0.12);
@@ -560,11 +563,11 @@ body.dark-mode .thought-body::-webkit-scrollbar-thumb {
   min-height: 4.8em;
   /* Faculty Glyphic ships in a single regular weight */
   font-family: "Faculty Glyphic", "Lora", Georgia, serif;
-  font-size: clamp(1.2rem, 1.05rem + 0.7vw, 1.5rem);
+  font-size: clamp(1.05rem, 0.95rem + 0.55vw, 1.3rem);
   font-weight: 400;
   line-height: 1.65;
   letter-spacing: 0.002em;
-  color: var(--thought-ink);
+  color: var(--thought-quote-ink);
   text-wrap: pretty;
 }
 
