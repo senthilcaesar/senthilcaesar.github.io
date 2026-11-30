@@ -8,7 +8,7 @@
   --thought-ink: var(--heading-color);
   --thought-ink-soft: var(--text-muted);
   /* The saying itself: a soft slate, quieter than the near-black headings */
-  --thought-quote-ink: #556377;
+  --thought-quote-ink: #3f4b5e;
   --thought-ember: var(--link-color);
   --thought-ember-soft: rgba(37, 99, 235, 0.08);
   --thought-edge: color-mix(in srgb, var(--border-color) 60%, transparent);
@@ -17,7 +17,7 @@
 body.dark-mode {
   --thought-ink: #ffffff;
   --thought-ink-soft: #94a3b8;
-  --thought-quote-ink: #b4c0cf;
+  --thought-quote-ink: #d3dbe5;
   --thought-ember: #93c5fd;
   --thought-ember-soft: rgba(147, 197, 253, 0.1);
   --thought-edge: rgba(255, 255, 255, 0.12);
