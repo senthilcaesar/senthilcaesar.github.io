@@ -381,6 +381,12 @@ body.dark-mode .icon-btn[data-tooltip]::after {
   transform: translateX(1.5px) scale(1.08);
 }
 
+/* Radio icon: gentle pulse on hover, as if broadcasting */
+#radio-link:hover svg,
+#radio-link:focus-visible svg {
+  transform: scale(1.12);
+}
+
 /* Book icon: subtle page-turn tilt on hover */
 #reading-list-btn.icon-btn:hover svg {
   transform: rotate(-5deg) scale(1.1);
