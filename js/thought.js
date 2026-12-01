@@ -65,7 +65,7 @@
             .filter(Boolean)
             .map(block => {
                 const body = block.replace(/^\d+[.)]\s*/, '');
-                const match = body.match(/^(.*\S)\s+[-–—]\s+([^-–—]+)$/);
+                const match = body.match(/^(.*\S)\s+[-–—]\s+((?:(?!\s[-–—]\s).)+)$/);
                 if (match) {
                     const author = match[2].trim();
                     // A real name is short; anything longer is part of the saying
