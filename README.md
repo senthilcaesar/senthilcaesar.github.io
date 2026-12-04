@@ -24,7 +24,7 @@ The project has been refactored for modularity, separating structure, layout, an
     ├── gears.js        # Three.js gears scene builder, shaders, and tilt listeners
     ├── terminal.js     # Retro terminal emulator UI, dragging, and Command database
     └── weather.js      # Canvas physics loops, obstacle coordinates caching, and particle engines
-├── audio/terminal/     # Kokoro voice-over clips for terminal output + clips.js index
+├── sounds/terminal/     # Kokoro voice-over clips for terminal output + clips.js index
 └── tools/terminal-voice/ # build.js re-renders those clips (run after editing an output)
 ```
 

@@ -964,7 +964,7 @@ function createGearLoop(svg, caption) {
     // added between sentences. Times are seconds into the track, from Whisper word
     // timestamps on the final file.
     const NARRATION = {
-        src: 'audio/happiness-loop.m4a',
+        src: 'sounds/happiness-loop.m4a',
         lines: [
             { at: 0.56, text: 'When you are a happy person, you see your life in a positive light.' },
             { at: 5.92, text: 'That positivity gives you the courage to take on new challenges, and it fuels your willpower.' },

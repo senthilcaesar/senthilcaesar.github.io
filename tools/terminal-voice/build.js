@@ -2,8 +2,8 @@
 // Pre-renders the terminal's voice-over with Kokoro (af_heart).
 //
 // It runs the real js/terminal.js in a sandbox, collects the spoken text of
-// every fixed command output, renders each one to audio/terminal/*.m4a and
-// writes audio/terminal/clips.js ({ fingerprint: file }). The page plays
+// every fixed command output, renders each one to sounds/terminal/*.m4a and
+// writes sounds/terminal/clips.js ({ fingerprint: file }). The page plays
 // a clip only when its fingerprint matches the text it is about to read, so
 // after editing an output, re-run this script; until then that output falls
 // back to the browser voice.
@@ -28,7 +28,7 @@ const vm = require("vm");
 const { execFileSync } = require("child_process");
 
 const ROOT = path.resolve(__dirname, "../..");
-const OUT_DIR = path.join(ROOT, "audio/terminal");
+const OUT_DIR = path.join(ROOT, "sounds/terminal");
 const VOICE = "af_heart";
 const SPEED = 0.83;
 const KOKORO_PY =

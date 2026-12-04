@@ -99,19 +99,19 @@
   ];
 
   // Voice-over: optionally read each command's output aloud. Fixed outputs
-  // have pre-rendered Kokoro clips (audio/terminal/), looked up by a
+  // have pre-rendered Kokoro clips (sounds/terminal/), looked up by a
   // fingerprint of the spoken text, so an edited output never plays stale
   // audio. Anything without a clip (dates, durations) uses the browser voice.
   const VOICE_KEY = "terminal-voice";
   const VOICE_ON_MESSAGE = "Voice-over on.";
-  const CLIP_DIR = "audio/terminal/";
+  const CLIP_DIR = "sounds/terminal/";
   const synth = "speechSynthesis" in window ? window.speechSynthesis : null;
   const canPlayClips = typeof Audio === "function";
   const voiceSupported = canPlayClips || !!synth;
   let voiceEnabled = false;
   let chosenVoice = null;
   let speechRun = 0; // bumps on every stop so stale callbacks are ignored
-  // { fingerprint: filename }, set by audio/terminal/clips.js. A script
+  // { fingerprint: filename }, set by sounds/terminal/clips.js. A script
   // rather than a fetch, so it also works when index.html is opened from disk.
   const clips = (canPlayClips && window.TERMINAL_VOICE_CLIPS) || {};
   let clipPlayer = null;
