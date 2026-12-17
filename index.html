@@ -130,12 +130,12 @@
     ></script>
     <script
       defer
-      src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"
+      src="js/vendor/GLTFLoader.js"
     ></script>
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="thought.css?v=20" />
+    <link rel="stylesheet" href="styles.css?v=2" />
+    <link rel="stylesheet" href="thought.css?v=21" />
 
     <!-- Typography Custom Styles -->
     <style>
@@ -610,7 +610,7 @@
           <div class="profile-container">
             <div class="speech-bubble">Hola!</div>
             <img
-              src="images/me.jpg"
+              src="images/me.webp"
               alt="Senthil Palanivelu"
               class="profile-img"
               width="180"
@@ -741,12 +741,10 @@
         <section class="content-column">
           <!-- Biography Section -->
           <article class="content-section">
+            <h1 class="bio-greeting" id="bio-greeting"
+              >Hi <span class="wave" title="Hello!">👋</span> I'm
+              <strong class="bio-name">Senthil Palanivelu</strong></h1>
             <p class="bio-paragraph">
-              <span class="bio-greeting" id="bio-greeting"
-                >Hi <span class="wave" title="Hello!">👋</span> I'm
-                <strong class="bio-name">Senthil Palanivelu</strong
-              ></span
-              >
               I’m a Computer Science graduate from UMass Boston.
             </p>
             <p class="bio-paragraph">
@@ -763,7 +761,7 @@
           <div class="sub-grid">
             <!-- Interests Column -->
             <div class="sub-list-col">
-              <h3 class="sub-section-title">Interests</h3>
+              <h2 class="sub-section-title">Interests</h2>
               <ul class="sub-list">
                 <li class="sub-list-item">
                   <div class="sub-list-text">
@@ -795,7 +793,7 @@
 
             <!-- Education Column -->
             <div class="sub-list-col">
-              <h3 class="sub-section-title">Education</h3>
+              <h2 class="sub-section-title">Education</h2>
               <ul class="sub-list">
                 <li class="sub-list-item">
                   <div class="sub-list-text">
@@ -1815,7 +1813,7 @@
     <script defer src="js/main.js?v=4"></script>
     <script defer src="js/gears.js"></script>
     <script defer src="models/bird-models.js"></script>
-    <script defer src="js/birds.js"></script>
+    <script defer src="js/birds.js?v=2"></script>
     <script defer src="sounds/terminal/clips.js"></script>
     <script defer src="js/terminal.js?v=2"></script>
     <script defer src="js/weather.js"></script>

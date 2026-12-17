@@ -749,6 +749,15 @@ body.dark-mode .thought-body::-webkit-scrollbar-thumb {
 }
 
 /* ---------- Reduced motion ---------- */
+/* Phones: the title and social icons sit beside the photo, right where the tab
+   would land, so dock it at the bottom edge instead. */
+@media (max-width: 720px) {
+  .thought-tab {
+    top: auto;
+    bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .thought-tab,
   .thought-drawer,

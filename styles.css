@@ -2,7 +2,7 @@
   --bg-color: #ffffff;
   --bg-secondary: #f8fafc;
   --text-color: #334155;
-  --text-muted: #64748b;
+  --text-muted: #475569;
   --heading-color: #0f172a;
   --link-color: #2563eb;
   --link-hover-color: #1d4ed8;
@@ -152,7 +152,7 @@ body::before {
   pointer-events: none;
   background:
     linear-gradient(var(--bg-image-overlay), var(--bg-image-overlay)),
-    url("images/nature.jpeg") center / cover no-repeat;
+    url("images/nature.webp") center / cover no-repeat;
   transition: background-color var(--transition-speed) ease;
 }
 
@@ -1194,6 +1194,81 @@ body.dark-mode .reading-list-btn {
   }
 }
 
+/* Phones: lead with who this is. The photo, title and social icons share one
+   compact row, the bio follows, and the date and gears come after it.
+   "display: contents" lets the sidebar and content items share one grid. */
+@media (max-width: 720px) {
+  .main-layout {
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 0 16px;
+  }
+
+  .main-layout .sidebar,
+  .main-layout .content-column {
+    display: contents;
+  }
+
+  .main-layout .profile-container {
+    grid-row: 1 / span 2;
+    margin-bottom: 16px;
+  }
+
+  .main-layout .profile-img {
+    display: block;
+    width: 104px;
+    height: 104px;
+    border-radius: 24px;
+  }
+
+  .main-layout .profile-title {
+    align-self: end;
+    margin: 0;
+    text-align: left;
+  }
+
+  .main-layout .social-links {
+    align-self: start;
+    justify-content: flex-start;
+    gap: 4px;
+    margin: 0 0 0 -12px; /* line the first icon up with the title text */
+  }
+
+  .content-column > .content-section,
+  .sidebar-date-badge,
+  #gear-canvas-container,
+  .sub-grid {
+    grid-column: 1 / -1;
+  }
+
+  .content-column > .content-section {
+    order: 1;
+  }
+
+  .main-layout .sidebar-date-badge {
+    order: 2;
+    justify-self: center;
+  }
+
+  #gear-canvas-container {
+    order: 3;
+    justify-self: center;
+  }
+
+  .main-layout .sub-grid {
+    order: 4;
+  }
+}
+
+@media (max-width: 360px) {
+  .main-layout .social-links {
+    gap: 0;
+  }
+
+  .main-layout .social-icon {
+    width: 42px;
+  }
+}
+
 /* Gear value labels (Happiness, Willpower, Confidence) */
 .gear-labels {
   position: absolute;
@@ -1286,6 +1361,7 @@ body.dark-mode .reading-list-btn {
   display: block;
   font-family: "Special Elite", "Courier New", monospace;
   font-size: 1.6rem;
+  font-weight: normal;
   word-spacing: 0.2em; /* Special Elite has a narrow space */
   line-height: 1.4;
   margin-bottom: 6px;
@@ -1301,6 +1377,7 @@ body.dark-mode .bio-greeting {
   font-family: inherit;
   font-size: inherit;
   font-weight: normal;
+  white-space: nowrap; /* the typewriter splits letters; never break mid-name */
   color: var(--sage-ink);
 }
 
@@ -1506,7 +1583,7 @@ body.dark-mode .sub-grid .sub-section-title {
   position: relative;
   display: flex;
   align-items: flex-end;
-  gap: 16px;
+  gap: 4px;
   list-style: none;
   padding: 12px 14px;
   margin: 0;
@@ -1547,12 +1624,13 @@ body.dark-mode .sub-grid .sub-section-title {
   flex-direction: column;
   align-items: center;
   justify-content: flex-end;
-  width: 62px;
+  width: 84px;
   /* Extra top area (offset by the negative margin) so the dock-magnified icon,
      which lifts ~16px and scales to 1.4, stays inside the link's hit region. */
-  height: 100px;
+  height: 120px;
   margin-top: -26px;
-  padding: 0 0 4px;
+  padding: 0;
+  gap: 8px;
   text-decoration: none;
   color: var(--text-color);
   box-sizing: border-box;
@@ -1622,17 +1700,10 @@ body.js-enabled .quick-link-card .card-mark {
     background-color var(--transition-speed);
 }
 
+/* The name sits under each icon as a caption, so nobody has to hover to learn it */
 .card-title {
-  position: absolute;
-  left: 50%;
-  bottom: 96px;
-  z-index: 50;
-  max-width: 170px;
-  padding: 6px 12px;
-  border-radius: 9px;
-  background: rgba(15, 23, 42, 0.94);
-  color: #ffffff;
-  box-shadow: 0 12px 24px -16px rgba(15, 23, 42, 0.64);
+  max-width: 100%;
+  color: var(--text-muted);
   font-family:
     "Plus Jakarta Sans",
     -apple-system,
@@ -1640,35 +1711,17 @@ body.js-enabled .quick-link-card .card-mark {
     "Segoe UI",
     Roboto,
     sans-serif;
-  font-size: 0.88rem;
-  font-weight: 700;
+  font-size: 0.72rem;
+  font-weight: 600;
   line-height: 1.25;
-  letter-spacing: 0.02em;
-  opacity: 0;
-  pointer-events: none;
+  text-align: center;
   white-space: nowrap;
-  transform: translate(-50%, 8px) scale(0.94);
-  transition:
-    opacity 0.18s ease,
-    transform 0.18s ease;
-}
-
-.card-title::after {
-  content: "";
-  position: absolute;
-  bottom: -4px;
-  left: 50%;
-  width: 8px;
-  height: 8px;
-  background: rgba(15, 23, 42, 0.94);
-  transform: translateX(-50%) rotate(45deg);
-  border-bottom-right-radius: 2px;
+  transition: color 0.18s ease;
 }
 
 .quick-link-card a:hover .card-title,
 .quick-link-card a:focus-visible .card-title {
-  opacity: 1;
-  transform: translate(-50%, 0) scale(1);
+  color: var(--heading-color);
 }
 
 /* Focus styles for keyboard navigation */
@@ -1730,19 +1783,6 @@ body.dark-mode .quick-link-card .card-mark {
     inset 0 1px 0 rgba(255, 255, 255, 0.13);
 }
 
-body.dark-mode .card-title {
-  background: rgba(30, 41, 59, 0.96);
-  color: #f8fafc;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  box-shadow: 0 12px 24px -16px rgba(0, 0, 0, 0.82);
-}
-
-body.dark-mode .card-title::after {
-  background: rgba(30, 41, 59, 0.96);
-  border-right: 1px solid rgba(255, 255, 255, 0.14);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-}
-
 @media (max-width: 1080px) {
   .quick-links-box {
     display: flex;
@@ -1791,9 +1831,8 @@ body.dark-mode .card-title::after {
   }
 
   .quick-link-card a {
-    width: 62px;
     /* No dock magnification on small screens, so no extended hit area needed. */
-    height: 72px;
+    height: 92px;
     margin-top: 0;
   }
 
@@ -1807,11 +1846,6 @@ body.dark-mode .card-title::after {
     border-radius: 15px;
     font-size: 1.55rem;
   }
-
-  .card-title {
-    bottom: 88px;
-    font-size: 0.82rem;
-  }
 }
 
 @media (hover: none) {
@@ -1820,10 +1854,8 @@ body.dark-mode .card-title::after {
     transform: translateY(-4px) scale(1.08);
   }
 
-  /* Touch devices never get a real hover, so the floating tooltip would never
-     show. Render the name as a static caption under the icon instead. */
   .quick-link-card a {
-    width: 76px;
+    width: 88px;
     height: auto;
     min-height: 92px;
     margin-top: 0;
@@ -1837,39 +1869,9 @@ body.dark-mode .card-title::after {
   }
 
   .card-title {
-    position: static;
-    z-index: auto;
-    max-width: 100%;
-    padding: 0;
-    border-radius: 0;
-    background: none;
-    box-shadow: none;
-    color: var(--text-muted);
     font-size: 0.72rem;
-    font-weight: 600;
-    line-height: 1.25;
-    letter-spacing: 0.01em;
-    text-align: center;
     white-space: normal;
-    opacity: 1;
-    transform: none;
     word-break: break-word;
-  }
-
-  .card-title::after {
-    display: none;
-  }
-
-  .quick-link-card a:hover .card-title,
-  .quick-link-card a:focus-visible .card-title {
-    transform: none;
-  }
-
-  body.dark-mode .card-title {
-    background: none;
-    border: 0;
-    box-shadow: none;
-    color: var(--text-muted);
   }
 }
 
@@ -3662,7 +3664,6 @@ body.weather-cloudy {
   --orb-color-2: rgba(100, 116, 139, 0.1);
   --bg-color: #f1f5f9;
   --bg-secondary: #e2e8f0;
-  --text-muted: #64748b;
 }
 body.dark-mode.weather-cloudy {
   --orb-color-1: rgba(71, 85, 105, 0.2);
