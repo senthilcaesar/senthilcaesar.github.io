@@ -568,6 +568,7 @@ body.dark-mode .thought-body::-webkit-scrollbar-thumb {
   line-height: 1.65;
   letter-spacing: 0.002em;
   color: var(--thought-quote-ink);
+  white-space: pre-line;
   text-wrap: pretty;
 }
 

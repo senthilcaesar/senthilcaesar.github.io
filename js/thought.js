@@ -22,7 +22,7 @@
     const quoteEl = drawer.querySelector('.thought-quote');
 
     const SOURCE = 'data/sayings.txt';
-    const CACHE_KEY = 'thoughtOfTheDay';
+    const CACHE_KEY = 'thoughtOfTheDay:v2';
     const SEEN_KEY = 'thoughtSeenOn';
     const TYPED_KEY = 'thoughtTypedOn';
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -54,18 +54,33 @@
     }
 
     // --- Parsing -------------------------------------------------------------
-    // Each saying is a block separated by blank lines, optionally numbered
-    // ("12. "), with the author after the last spaced dash ("... - Aristotle").
+    // Each saying is a block separated by blank lines (or numbered "12. "),
+    // with the author after the last spaced dash ("... - Aristotle").
+    // Splitting on numbered entries when present keeps multi-paragraph sayings
+    // intact even if they contain blank lines, and prevents adjacent numbered
+    // sayings from merging when a blank line is missing.
     function parseSayings(raw) {
-        return raw
-            .replace(/^﻿/, '')
+        const normalized = raw
+            .replace(/^\uFEFF/, '')
             .replace(/\r\n?/g, '\n')
-            .split(/\n\s*\n/)
-            .map(block => block.replace(/\s+/g, ' ').trim())
+            .trim();
+        if (!normalized) return [];
+
+        const blocks = /^\d+[.)]\s/.test(normalized)
+            ? normalized.split(/\n(?=\d+[.)]\s)/)
+            : normalized.split(/\n\s*\n/);
+
+        return blocks
+            .map(block => block
+                .replace(/^\d+[.)]\s*/, '')
+                .split('\n')
+                .map(line => line.replace(/[ \t]+/g, ' ').trim())
+                .join('\n')
+                .replace(/\n{3,}/g, '\n\n')
+                .trim())
             .filter(Boolean)
-            .map(block => {
-                const body = block.replace(/^\d+[.)]\s*/, '');
-                const match = body.match(/^(.*\S)\s+[-–—]\s+((?:(?!\s[-–—]\s).)+)$/);
+            .map(body => {
+                const match = body.match(/^([\s\S]*\S)\s+[-–—]\s+((?:(?!\s[-–—]\s).)+)$/);
                 if (match) {
                     const author = match[2].trim();
                     // A real name is short; anything longer is part of the saying
