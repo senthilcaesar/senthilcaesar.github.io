@@ -1,4 +1,4 @@
-1. A good life is one where you develop your strengths, realize your potential and become what it is in your nature to become - Aristotle
+﻿1. A good life is one where you develop your strengths, realize your potential and become what it is in your nature to become - Aristotle
 
 
 2. The purpose of a person’s life becomes emphatically not happiness but the fulfillment of his potentialities - Wilhelm von Humboldt
@@ -34,7 +34,7 @@
 12. What gets measured gets done. The simple act of putting a measure on something is tantamount to getting it done - Mason Haire
 
 
-13. A leader does not force people to submit and follow him by the sheer overwhelming magic of his personality or persuasive powers. In fact, he is influential by strengthening and inspiring his audience. The leader arouses confidence in his followers. The followers feel better able to accomplish whatever goals the team shares.
+13. A leader does not force people to submit and follow him by the sheer overwhelming magic of his personality or persuasive powers. In fact, he is influential by strengthening and inspiring his audience. The leader arouses confidence in his followers. The followers feel better able to accomplish whatever goals the team shares - Senthil Palanivelu
 
 
 14. The rationalist approach does not celebrate informality. Analyze, Plan, Tell, Specify and check up are the verbs of the rational process. Interact, Test, Try, Fail, Stay in touch, Learn, Shift direction, Adapt, Modify and see are some of the verbs of the informal managing process. The latter produces top performers - Thomas J Peters / Robert H Waterman
@@ -70,8 +70,6 @@
 
 
 24. You can’t ever achieve anything worthwhile in life if you don’t enjoy it. If you love what you’re doing, you’ll probably do well. But if you hate what you’re doing, you’re never going to be great at it. If you’re not that good at something, you probably aren’t going to enjoy it. Happiness occurs because you’re doing something useful with your life - David Rubenstein
-
-
 25. What are you willing to struggle for even on days when it sucks? - Senthil Palanivelu
 
 
@@ -230,8 +228,12 @@ People who use these power phrases are often seen as leaders and eventually beco
 72. Racism is the last of human delusions to be overcome, a force that left its hideous and ineradicable stains in history - George Frisbie Hoar
 
 
-73. Today, globalization has brought all the different quarters of the globe so close together that it is impossible to isolate them one from another.
-Today we are faced with the pre-eminent fact that if civilization is to survive we must cultivate the science of human relationships - the ability of peoples, of all kinds, to live together and work together in the same world, at peace.
+73. Today, globalization has brought all the different quarters of the globe so close together that it is impossible to isolate them one from another. 
+
+
+Today we are faced with the pre-eminent fact that if civilization is to survive we must cultivate the science of human relationships - the ability of peoples, of all kinds, to live together and work together in the same world, at peace. 
+
+
 In embarking on the building of a world fellowship, we have set ourselves a long and arduous task, a task which will challenge our patience, our intelligence, our imagination, as well as our faith. The only limit to our realization of tomorrow will be our doubts of today. Let us move forward with strong and active faith - Franklin D.Roosevelt
 
 
@@ -287,8 +289,6 @@ In embarking on the building of a world fellowship, we have set ourselves a long
 
 
 91. It is the better part of wisdom not to accept failure ignominiously, but to risk it gloriously - Soong Mei Ling
-
-
 92. Man’s mettle is tested both in adversity and in success. Twice is this true of the soul of a nation - Soong Mei Ling
 
 
@@ -317,11 +317,9 @@ In embarking on the building of a world fellowship, we have set ourselves a long
 
 
 99. How could an inconsistent half-way democracy preach about self-determination abroad when it conferred freedom for some and subordination for others at home? - Alain Locke
-
-
 100. Character is what you say and what you do
 * A sign of genuine moral progress is dearly to love the character of those whose conduct we desire to imitate and always to accompany our wanting to be like them with good will, which awards them respect and honor
-* The education of character is very much a question of models. We model ourselves so unconsciously after the characters, manners, habits and opinions of those who are about us. Personal contact with the good was desirable whenever possible, but reading could supply what acquaintances did not. The chief use of “Biography” consists in the noble models of character in which it abounds. 
+* The education of character is very much a question of models. We model ourselves so unconsciously after the characters, manners, habits and opinions of those who are about us. Personal contact with the good was desirable whenever possible, but reading could supply what acquaintances did not. The chief use of “Biography” consists in the noble models of character in which it abounds - Senthil Palanivelu
 
 
 101. Candor speaks to a person’s character. Candor is the quality of being honest and sincere - Senator Patrick Leahy
@@ -337,8 +335,6 @@ In embarking on the building of a world fellowship, we have set ourselves a long
 
 
 105. The most dangerous criminal may be the person gifted with reason, but no morals. Intelligence plus character is the goal of true education. The sum of moral and mental qualities is what distinguishes a person - Martin Luther King Jr
-
-
 106. Once you get over the “Calf-Love” stage, you will find a person whose character you admire and respect, who tastes are like your own, and whose comradeship you long for - Robert Baden Powell
 
 
@@ -354,14 +350,113 @@ In embarking on the building of a world fellowship, we have set ourselves a long
 110. Character should not be confused with personality. The former refers to the disposition of an individual and the traits which he possess, while the latter embraces the entire man both physically and mentally - Hamilton McCormick
 
 
-111. A society formed of all the nations of the world: English, French, Germans. People having different languages, beliefs, opinions; in a word, a society without roots, without memories, without prejudices, without routines, without common ideas, without a national character, yet a hundred times happier than our own; more virtuous? I doubt it. That is the starting point: What serves as the link among such diverse elements? What makes all of this into one people? Interest. That is the secret. The private interest that breaks through at each moment, the interest that, moreover, appears openly and even proclaims itself as a social theory.
-As one digs deeper into the national character of Americans, one sees that they have sought the values of everything in this world only in the answer to this single question: How much money will it bring in?
+111. A society formed of all the nations of the world: English, French, Germans. People having different languages, beliefs, opinions; in a word, a society without roots, without memories, without prejudices, without routines, without common ideas, without a national character, yet a hundred times happier than our own; more virtuous? I doubt it. That is the starting point: What serves as the link among such diverse elements? What makes all of this into one people? Interest. That is the secret. The private interest that breaks through at each moment, the interest that, moreover, appears openly and even proclaims itself as a social theory. 
+
+
+As one digs deeper into the national character of Americans, one sees that they have sought the values of everything in this world only in the answer to this single question: How much money will it bring in? - Alexis de Tocqueville
 
 
 112. Earliest or first impression are the deepest and most lasting - the ones that impress the individual with what we, in modern terms and modern times, call Character - Senthil Palanivelu
-
-
 113. Personality comes from a Latin word for Mask. Character comes from a Greek word for Engraving. The former term suggests appearance, visible behavior, and surface quality. The latter suggests deep (perhaps Inborn), fixed and basic structure - Gordon Allport
 
 
 114. It is convenient and relatively harmless satisfaction of the inclination to aggression, by means of which cohesion between the members of the community is made easier - Senthil Palanivelu
+
+
+115. Fundamental and constructive change need not always come slowly, incrementally, but can be achieved through great leap of thought and action - American Revolutionary Leaders (Founding Fathers)
+
+
+116. It is my principle that the will of the majority should always prevail - Thomas Jefferson
+
+
+117. Change was the product not of any individual will but of combinations of many people working to common ends. Planning leadership is inevitably collective, “combinations” whose leaders move and empower followers, who in turn empower and impel their leader - become leaders themselves - Charles William Eliot
+
+
+118. De Lesseps’s failure in Panama was less moral than intellectual. He had drawn assumptions from a situation in one part of the world (suez canal) that fatally compromised his work in another. Sometimes nothing fails like success - Senthil Palanivelu
+
+
+119. An “event-making” person is the one whose actions influenced subsequent developments along a quite different course than would have been followed if those actions had not been taken, actions that were the consequences of outstanding capacities of intelligence, will and character rather than accidents of position. A hero is great not only because of what he does but of what he is because of his traits - Sidney Hook
+
+
+120. The leader is characterized by a strong desire for responsibility and completion of tasks, vigor and persistence in the pursuit of goals, venturesomeness and originality in problem solving, self confidence, willingness to accept consequences, tolerance for stress, frustrations and delay - Bernard Bass
+
+
+121. Humankind has to some degree learned to cope with hurricanes and floods, with wildly rampant wars and violence, with atomic and nuclear wars. We humans have not learned how to control our day-to-day behavior and misbehaviors in the face of mounting wants, hopes and demands, because we have not learned how to analyze the turbulent processes involved - James MacGregor Burns
+
+
+122. Nothing offers so clear and urgent a challenge to leadership, nothing tests it so decisively, as human wants and needs. Leadership has its origin in the responsiveness of leaders to followers wants, and in followers responsiveness to leaders articulation of needs, empowering both leaders and followers in the struggle for change - James MacGregor Burns
+
+
+123. Every product is a “bait” with which to seduce away the other’s very being, his money; every real and possible need is a weakness which will lead the fly to the glue pot - Karl Marx
+
+
+124. It isn’t enough for people to just show up and do their jobs. Everyone has to see the big picture, advance solutions and open up useful opportunities and resist the forces that continually make them small - Henry F. De Sio, Jr
+
+
+125. Leaders empathetically comprehend the wants of followers and respond to them as legitimate needs, articulating them as values. He helps followers transform them into hopes and aspirations, and then into more purposeful expectations and finally into demands.
+Leaders rise one step ahead of followers in this political hierarchy, but continued progress depends on their ability to stay closely attuned to the evolving wants, needs and expectations of followers - in short, to learn from and be led by followers.
+It requires a commitment to a process in which leaders and followers together pursue self-actualization (The fulfillment of one’s talent and potentialities). Efficacy is enhanced potential for self-fulfillment - “to become everything that one is capable of becoming”
+What leaders and followers become, above all, are active agents for change, capable of self-determination of transforming their contingency into destiny - James MacGregor Burns
+
+
+126. Sensitivity to deep conflict between accepted meanings and actualities and frustration at the inability to reconcile the two is creativity’s precondition - James MacGregor Burns
+
+
+127. The inheritors of an existing system or structure are natural defenders of the status quo - Hoover Republicans
+
+
+128. The innovators or initiators bring creative insights, new ideas and approaches, into proposals for change that affect the existing system, suggest the means of realizing such change, and emerge as an alternative leadership - Roosevelt and the New Dealers
+
+
+129. True empowerment gives people “the confidence, competence, freedom and resources to act on their own judgements” and entails a distinct set of moral understanding and commitments between leaders and followers - Joanne Ciulla
+
+
+130. Socialized leaders recognize followers' needs, respect their autonomy, and engage them, while Personalized individuals dominate followers and ignore their needs except when necessary to advance their own ambitions - Jane M. Howell
+
+
+131. To differentiate the leadership of a Luther from the leadership of a Hitler is crucial for a political science that is to “make sense”; If a political science is incapable of that, it is pseudo-science, because the knowledge it imparts is corrupting and not guiding - Carl Friedrich
+
+
+132. Every action in any given moment has to be an act of Leadership - Henry F. De Sio, Jr
+
+
+133. An innovative mind could proactively solve unsolvable problems; a service heart had the capacity for earnestly understanding the need of others; an entrepreneurial spirit could courageously step into the tensions inherent in a process and see the toughest challenges through to the end; and a collaborative spirit was fundamental in a fluid and interdependent work environment - Henry F. De Sio, Jr
+
+
+134. The top students or employees do not necessarily do better because they are in fact better performers, but because you give them more attention, offer them better opportunities, and create work conditions in which they can thrive - Iris Bohnet
+
+
+135. Your ability to see and empathize with another’s experience is the way you identify challenges and opportunities requiring a solution or a plan. It is also how you maintain trust and credibility, and what allows you to engage in the system. The new world requires the ability to see through someone else’s eyes - Henry F. De Sio, Jr
+
+
+136. There is one secret for tackling the empathy deficit in society and that is to nurture your curiosity about strangers. One of the best ways to flex your empathy muscles is to have a conversation with a stranger at least once a week - someone from a different background than yours, like the person who cleans  the office where you work or the quiet librarian living across the street - Henry F. De Sio, Jr
+
+
+137. Two simple steps for cultivating empathy
+* The first step is to simply sharpen our empathy awareness by making the conscious decision to try to understand another person
+* Once we have made that choice, we must hone our curiosity as a way to foster dialogue and discovery
+            The act of attempting to understand what someone is thinking exercises our empathic ability - Henry F. De Sio, Jr
+
+
+138. Leaders lead with their well-honed ability to understand what others need and then act on that understanding - Henry F. De Sio, Jr
+
+
+139. Empathy is really just stepping imaginatively into someone else's shoes and getting in touch with how they see the world and how they feel, you can then use that understanding to guide your own actions - Henry F. De Sio, Jr
+
+
+140. Luck is when opportunity meets preparation - Seneca
+
+
+141. It’s not a few people telling everyone else what to do. New leadership for today’s world requires everyone see together, think together and build together - Bill Drayton
+
+
+142. The world continues to offer glittering prizes to those who have stout hearts and sharp words - Lord Birkenhead
+
+
+143. I stopped waiting for the world to improve and exercised my right to intervene in that world, or at least to express my opinion about it - Vaclav Havel
+
+
+144. Poison is in everything, and no thing is without poison. The dosage makes it either poison or a remedy - Paracelsus
+
+
+145. There is no need to spend time with people whose energy does not match yours. You might end up exhausting yourselves in the process - Song Hye kyo
